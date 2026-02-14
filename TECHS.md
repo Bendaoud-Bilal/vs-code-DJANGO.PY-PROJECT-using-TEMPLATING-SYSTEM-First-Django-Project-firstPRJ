@@ -1,0 +1,5 @@
+# Techs
+
+- Django
+- Python
+- pip
